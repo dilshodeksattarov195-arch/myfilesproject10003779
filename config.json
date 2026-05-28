@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "emailealculate",
+        "uuid": 3469122,
+        "checksum": "6i5ec"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
